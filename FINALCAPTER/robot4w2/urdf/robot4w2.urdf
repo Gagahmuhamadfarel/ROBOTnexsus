@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="robot4w2">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.0078795 0.00077459 0.041095"
+        rpy="0 0 0" />
+      <mass
+        value="1.5352" />
+      <inertia
+        ixx="0.0041187"
+        ixy="5.5823E-06"
+        ixz="3.2535E-15"
+        iyy="0.012702"
+        iyz="-1.2201E-18"
+        izz="0.016603" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="rodakiribwh_Link">
+    <inertial>
+      <origin
+        xyz="1.6966E-08 -0.023829 -1.0182E-07"
+        rpy="0 0 0" />
+      <mass
+        value="0.1728" />
+      <inertia
+        ixx="4.6952E-05"
+        ixy="-2.2023E-18"
+        ixz="-1.98E-17"
+        iyy="6.4174E-05"
+        iyz="9.4736E-18"
+        izz="4.6952E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/rodakiribwh_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/rodakiribwh_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_kiriBAWAH"
+    type="continuous">
+    <origin
+      xyz="-0.2 0.18325 0.022"
+      rpy="0 -0.084622 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rodakiribwh_Link" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="rodakiriats_Link">
+    <inertial>
+      <origin
+        xyz="7.5112E-08 -0.023829 -7.08E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.1728" />
+      <inertia
+        ixx="4.6952E-05"
+        ixy="-7.5008E-18"
+        ixz="-8.8465E-18"
+        iyy="6.4174E-05"
+        iyz="6.1879E-18"
+        izz="4.6952E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/rodakiriats_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/rodakiriats_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_kiriATAS"
+    type="continuous">
+    <origin
+      xyz="0.2 0.18325 0.022"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rodakiriats_Link" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="rodakananatas_Link">
+    <inertial>
+      <origin
+        xyz="-7.08E-08 0.023829 7.5112E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.1728" />
+      <inertia
+        ixx="4.6952E-05"
+        ixy="-6.1602E-18"
+        ixz="-8.8516E-18"
+        iyy="6.4174E-05"
+        iyz="7.4531E-18"
+        izz="4.6952E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/rodakananatas_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/rodakananatas_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_kananATAS"
+    type="continuous">
+    <origin
+      xyz="0.2 -0.18325 0.022"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rodakananatas_Link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="rodakananbwh_Link">
+    <inertial>
+      <origin
+        xyz="-7.08E-08 0.023421 -7.5112E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.1728" />
+      <inertia
+        ixx="4.6952E-05"
+        ixy="6.2253E-18"
+        ixz="8.83E-18"
+        iyy="6.4174E-05"
+        iyz="7.5076E-18"
+        izz="4.6952E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/rodakananbwh_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/rodakananbwh_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_kananBAWAH"
+    type="continuous">
+    <origin
+      xyz="-0.2 -0.18325 0.022"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rodakananbwh_Link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="sensordepan_Link">
+    <inertial>
+      <origin
+        xyz="0.0036835 3.0075E-05 0.00041581"
+        rpy="0 0 0" />
+      <mass
+        value="0.0057082" />
+      <inertia
+        ixx="1.1247E-06"
+        ixy="2.5349E-13"
+        ixz="-2.9986E-09"
+        iyy="2.0431E-07"
+        iyz="1.9203E-14"
+        izz="1.0828E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/sensordepan_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.10196 0.10196 0.10196 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/sensordepan_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="JOINT_SENSOR_DEPAN"
+    type="fixed">
+    <origin
+      xyz="0.23209 0.0059934 0.009585"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="sensordepan_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="sensorkiri_Link">
+    <inertial>
+      <origin
+        xyz="0.0036835 3.0075E-05 0.00041581"
+        rpy="0 0 0" />
+      <mass
+        value="0.0057082" />
+      <inertia
+        ixx="1.1247E-06"
+        ixy="2.5349E-13"
+        ixz="-2.9986E-09"
+        iyy="2.0431E-07"
+        iyz="1.9203E-14"
+        izz="1.0828E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/sensorkiri_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.10196 0.10196 0.10196 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/sensorkiri_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="JOINT_SENSOR_KIRI"
+    type="fixed">
+    <origin
+      xyz="-0.0048711 0.1233 0.009585"
+      rpy="0 0 1.5708" />
+    <parent
+      link="base_link" />
+    <child
+      link="sensorkiri_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="sensorkanan_Link">
+    <inertial>
+      <origin
+        xyz="0.0036835 3.0075E-05 0.00041581"
+        rpy="0 0 0" />
+      <mass
+        value="0.0057082" />
+      <inertia
+        ixx="1.1247E-06"
+        ixy="2.5349E-13"
+        ixz="-2.9986E-09"
+        iyy="2.0431E-07"
+        iyz="1.9203E-14"
+        izz="1.0828E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/sensorkanan_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.10196 0.10196 0.10196 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/sensorkanan_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="JOINT_SENSOR_KANAN"
+    type="fixed">
+    <origin
+      xyz="0.0019567 -0.12532 0.009585"
+      rpy="0 0 -1.5708" />
+    <parent
+      link="base_link" />
+    <child
+      link="sensorkanan_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="sesorbelakng_Link">
+    <inertial>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <mass
+        value="0" />
+      <inertia
+        ixx="0"
+        ixy="0"
+        ixz="0"
+        iyy="0"
+        iyz="0"
+        izz="0" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/sesorbelakng_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot4w2/meshes/sesorbelakng_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="JOINT_SESNOR_BELAKANG"
+    type="fixed">
+    <origin
+      xyz="-0.229728930465349 0.00569543884007783 0.0095850400081489"
+      rpy="0 0 -3.14159265358979" />
+    <parent
+      link="base_link" />
+    <child
+      link="sesorbelakng_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>
